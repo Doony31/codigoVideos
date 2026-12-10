@@ -6,6 +6,7 @@ Código fuente de mis videos de programación en C++ (estructuras de datos, punt
 
 | Carpeta | Video | Tema |
 |---------|-------|------|
+| [FINAL-Introduccion-Algoritmos](FINAL-Introduccion-Algoritmos/) | [Examen Final - Introducción a los Algoritmos](https://youtu.be/ZUypjwlFpMY) | Examen final (arreglos dinámicos y juego en matriz) |
 | [ListasDoblementeEnlazadas](ListasDoblementeEnlazadas/) | [Listas Doblemente Enlazadas en C++ en 12 minutos](https://youtu.be/I4s2pmL4wig) | Lista doblemente enlazada con nodos y punteros |
 | [Colas](Colas/) | [Colas en C++ desde cero: Queue, FIFO, enqueue y dequeue](https://youtu.be/WC1Deyo4vnk) | Cola con nodos y punteros |
 | [Pilas](Pilas/) | [Pilas en C++ desde cero: Stack, LIFO, push y pop](https://youtu.be/lyKOsSD6yCc) | Pila con nodos y punteros |
